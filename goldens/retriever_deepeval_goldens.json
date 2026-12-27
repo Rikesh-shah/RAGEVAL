@@ -1,0 +1,92 @@
+[
+  {
+    "id": "g001",
+    "query": "How does multiple human evaluators and rubric clarity reduce individual bias in assessments?",
+    "ideal_answer": "Multiple human evaluators reduce individual bias by balancing out any one person's subjective views, while a clear rubric minimizes ambiguity, ensuring consistent and objective assessments.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g002",
+    "query": "How does recall@K quantify retriever effectiveness by measuring correct items in top K retrieved?",
+    "ideal_answer": "Recall@K quantifies retriever effectiveness by measuring the proportion of all relevant items that appear within the top K documents retrieved. It shows how many correct items the retriever successfully picks from the vector database among its top K results, indicating how well the retriever is working.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g003",
+    "query": "If Ask Crick Info scaled to all matches, how would instant fan queries reshape live cricket commentary?",
+    "ideal_answer": "If Ask Crick Info scaled to all matches, instant fan queries would make live cricket commentary more interactive and data-driven by providing real-time answers to diverse questions, enhancing fan engagement and reducing the burden on commentary teams and analysts.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g004",
+    "query": "If LLM evals reveal flaws in past AI courses, how might that reshape your learning priorities?",
+    "ideal_answer": "If LLM evals reveal flaws in past AI courses, it would be important to revisit those areas to strengthen your understanding and skills. Prioritize learning evaluation techniques and focus on improving weak spots identified by the evals to build more effective LLM-based applications.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g005",
+    "query": "Define configuration gaming in AI benchmarking, including its impact on fairness and score inflation.",
+    "ideal_answer": "Configuration gaming in AI benchmarking refers to manipulating the testing setup to give a model the most favorable conditions—such as providing additional tools like a Python interpreter—while rival models receive default or less advantageous settings. This practice inflates scores unfairly and undermines the fairness of comparisons, as it does not reflect true model capabilities but rather advantages gained through biased configurations.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g006",
+    "query": "How do pass@1, pass@k, and majority@k scoring strategies differ, and how do tool allowances affect benchmarks?",
+    "ideal_answer": "Pass@1 measures success based on the single top answer, pass@k considers if any of the top k answers are correct, and majority@k requires the majority of the top k answers to be correct. Tool allowances impact benchmarks by enabling models to use external aids like web search or code interpreters, which can improve accuracy; however, some benchmarks like GSM 8k disallow tools to ensure evaluation without external assistance.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g007",
+    "query": "How do faithfulness, answer relevance, and retriever relevance collectively validate RAG pipeline performance?",
+    "ideal_answer": "Faithfulness ensures the answer is based on the given context without hallucination, retriever relevance checks if the retrieved context is pertinent to the question, and answer relevance verifies that the answer appropriately addresses the question. Together, these three metrics validate the RAG pipeline's performance by confirming that retrieval, generation, and relevance align effectively.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g008",
+    "query": "How do question-context relevance, answer-context faithfulness, and rag triad metrics evaluate a rag pipeline?",
+    "ideal_answer": "The rag triad metrics evaluate a RAG pipeline by assessing three key aspects: question-context relevance measures how relevant the retrieved context is to the user's question; answer-context faithfulness checks if the generated answer accurately reflects the retrieved context; together, these metrics ensure the pipeline effectively connects the retriever and generator to produce reliable answers.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g009",
+    "query": "How do evaluation methods differ between simple chatbots, retrieval-based bots, and multimodal LLME apps?",
+    "ideal_answer": "Evaluation methods differ based on the type of LLME application: simple chatbots are typically evaluated on conversational quality and relevance; retrieval-based chatbots focus on the accuracy and appropriateness of retrieved responses; multimodal LLME apps, such as image generators, require evaluation across multiple modalities, assessing both text and generated content quality. Additionally, fixed schema output applications are evaluated on the correctness of their structured outputs, like classification accuracy in the Zomato email case study.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g010",
+    "query": "If an LLM app fails, how might UI, prompts, APIs, orchestration, and guardrails interplay?",
+    "ideal_answer": "If an LLM app fails, issues could stem from multiple components: a poor user interface may confuse users; ineffective prompts or system prompts can lead to incorrect outputs; faulty or missing APIs and tools can disrupt functionality; weak orchestration might cause improper control flow or parallel processing errors; and inadequate guardrails can allow undesired or unsafe responses. All these elements must work together properly for the app to function reliably.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g011",
+    "query": "If Model Eval fails benchmarks, how might Application Eval salvage LLM app deployment?",
+    "ideal_answer": "If Model Eval fails benchmarks, Application Eval can still salvage LLM app deployment by focusing on real-world application performance and user-specific criteria, ensuring the LLM meets practical needs despite benchmark shortcomings.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g012",
+    "query": "If model evals failed but application evals passed, how would you interpret LLM performance?",
+    "ideal_answer": "If model evals failed but application evals passed, it suggests that while the LLM itself may have shortcomings in isolated tests, the overall LLM-based application performs well in practical, real-world scenarios. This indicates the application’s design or additional components might compensate for the model's weaknesses.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g013",
+    "query": "How does the Colombian airline injury incident compare to ChatGPT’s fabricated airline injury case responses?",
+    "ideal_answer": "The Colombian airline injury incident involved a real accident where a trolley hit a passenger, causing injury. In contrast, ChatGPT fabricated past airline injury cases and compensation details when asked, providing false information rather than factual data.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g014",
+    "query": "Will overlap occur between Himanshu’s RAG/agents deep eval and full GenAI LLM eval overview sessions?",
+    "ideal_answer": "Yes, there will be some overlap between Himanshu’s deep eval sessions on RAG and agents and the full GenAI LLM eval overview. However, Himanshu focuses specifically on RAG and agents, while the full overview covers the entire GenAI landscape in more detail. The sessions are complementary despite some repetition.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g015",
+    "query": "Compare GROK’s 2.5L cost efficiency against Tera and Kimi K3’s pricing tiers.",
+    "ideal_answer": "GROK costs 2.5 lakh, which is almost half the expense of Tera and significantly less than Kimi K3. Despite the lower cost, GROK maintains about 90% accuracy, making it a clear cost-efficient choice compared to the higher-priced Tera and Kimi K3.",
+    "source": "TODO-verify"
+  }
+]
