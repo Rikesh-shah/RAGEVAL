@@ -6,7 +6,7 @@ from deepeval import evaluate
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import ContextualRecallMetric, ContextualPrecisionMetric
 
-from src.reranker import RerankingRetriever
+from src.reranker import CROSS_ENCODER, RerankingRetriever
 
 load_dotenv()
 
@@ -52,11 +52,13 @@ evaluate(
     test_cases=test_cases,
     metrics=metrics,
     hyperparameters={
-        "retriever": "base_k5",          # vs "reranked" when you swap it in
+        "retriever": "reranked",
+        "reranker_model": CROSS_ENCODER,
         "embedding_model": "text-embedding-3-large",
         "chunk_size": 1000,
         "chunk_overlap": 150,
-        "top_k": 3,
+        "fetch_k": retriever.fetch_k,
+        "top_k": retriever.top_k,
         "judge_model": JUDGE_MODEL,
         "golden_set": GOLDEN_PATH,
     },

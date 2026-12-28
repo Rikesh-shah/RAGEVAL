@@ -44,5 +44,5 @@ for i, g in enumerate(goldens, 1):
 with open("goldens/retriever_deepeval_goldens.json", "w") as f:
     json.dump(rows, f, indent=2, ensure_ascii=False)
 
-print(f"wrote {len(rows)} DRAFT goldens -> goldens/component_goldens_draft.json")
+print(f"wrote {len(rows)} DRAFT goldens -> goldens/retriever_deepeval_goldens.json")
 print("!! REVIEW EVERY ONE before using: check grounding, trim padding, fix leading questions.")
