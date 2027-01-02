@@ -38,6 +38,18 @@ def generate (query: str, context: list[str]) -> str:
     return chain.invoke({"question": query, "context": context_text})
 
 
+def generate_stream(query: str, context: list[str]):
+    """Streaming twin of generate(): yield answer text pieces as they arrive.
+
+    Empty chunks (OpenAI often sends an empty first delta) are skipped, so the
+    first yielded piece is the first *visible* token -- what TTFT should clock.
+    """
+    context_text = "\n\n".join(context)
+    for piece in chain.stream({"question": query, "context": context_text}):
+        if piece:
+            yield piece
+
+
 if __name__ == "__main__":
     ctx = [
         "online eval means evaluating your system on live production traffic."
